@@ -1,29 +1,27 @@
-<?xml version="1.0" encoding="UTF-8"?>
-<xbel version="1.0">
+<!DOCTYPE NETSCAPE-Bookmark-file-1>
+<META HTTP-EQUIV="Content-Type" CONTENT="text/html; charset=UTF-8">
+<TITLE>Bookmarks</TITLE>
+<H1>Bookmarks Menu</H1>
 
-    <folder>
-        <title>Folder A</title>
-    </folder>
+<DL><p>
+    <DT><H3>Folder A</H3>
+    <DL><p>
+    </DL><p>
 
-    <folder>
-        <title>Folder B</title>
-        <folder>
-            <title>B1</title>
-        </folder>
-    </folder>
+    <DT><H3>Folder B</H3>
+    <DL><p>
+        <DT><H3>B1</H3>
+        <DL><p>
+        </DL><p>
+    </DL><p>
 
-    <folder>
-        <title>Keep</title>
-        <bookmark href="https://keep.google.com/">
-            <title>Google Keep</title>
-        </bookmark>
-    </folder>
+    <DT><H3>Keep</H3>
+    <DL><p>
+        <DT><A HREF="https://keep.google.com/">Google Keep</A>
+    </DL><p>
 
-    <folder>
-        <title>Repositories</title>
-        <bookmark href="https://github.com/USERNAME?tab=repositories">
-            <title>GitHub Repositories</title>
-        </bookmark>
-    </folder>
-
-</xbel>
+    <DT><H3>Repositories</H3>
+    <DL><p>
+        <DT><A HREF="https://github.com/USERNAME?tab=repositories">GitHub Repositories</A>
+    </DL><p>
+</DL><p>
